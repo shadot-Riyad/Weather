@@ -1,20 +1,25 @@
-# ⛅ Weather App by Riyad
+<h1 align="center">⛅ Weather App</h1>
 
-> Shows the weather for a searched city using OpenWeatherMap.
+<p align="center"><i>Type a city, see its weather.</i></p>
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square)
+<p align="center"><a href="https://shadot-riyad.github.io/Weather/"><b>🔗 Open the live site</b></a></p>
 
-| 📌 Info | Details |
-|---|---|
-| Author | Shadot Hossan Riyad |
+## 📌 About
 
-## 🔗 Live Demo
-[Open the site](https://shadot-riyad.github.io/Weather/)
+I built this in 2024 to practise calling an API from a web page. It gets data from OpenWeatherMap.
+
+## 🛠️ Built With
+
+HTML, CSS and JavaScript
 
 ---
 
-## 👤 Author
-**Shadot Hossan Riyad**
+<h3 align="center">🤝 Let’s Connect</h3>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/shadot-riyad7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDkuNzVoNFYyMUgzek05LjUgOS43NWgzLjgzdjEuNTRoLjA1Yy41My0xIDEuODQtMi4wNiAzLjc5LTIuMDYgNC4wNSAwIDQuOCAyLjY3IDQuOCA2LjEzVjIxaC00di01YzAtMS4xOS0uMDItMi43Mi0xLjY2LTIuNzItMS42NiAwLTEuOTEgMS4zLTEuOTEgMi42M1YyMWgtNHoiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.facebook.com/Shadot.Riyad"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://shadot-riyad.github.io/Riyad_v5.2/"><img src="https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+</p>
 
-🌐 [Portfolio](https://shadot-riyad.github.io/Riyad_v5.2/) · 💻 [GitHub](https://github.com/shadot-Riyad)
+<p align="center"><sub>Shadot Hossan Riyad</sub></p>
