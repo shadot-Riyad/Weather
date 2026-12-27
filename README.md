@@ -15,6 +15,6 @@
 
 ## 👤 Author
 **Shadot Hossan Riyad**
-Support & QA Engineer · Dhaka, Bangladesh
+
 
 🌐 [Portfolio](https://shadot-riyad.github.io/Riyad_v5.2/) · 💻 [GitHub](https://github.com/shadot-Riyad)
